@@ -1,0 +1,176 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: "Inter Variable", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-muted: var(--primary-muted);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-foreground: var(--brand-accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-jp: var(--jp);
+  --color-jp-muted: var(--jp-muted);
+  --color-pos-noun: var(--pos-noun);
+  --color-pos-verb: var(--pos-verb);
+  --color-pos-adj: var(--pos-adj);
+  --color-pos-particle: var(--pos-particle);
+  --color-pos-adv: var(--pos-adv);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: rgb(247, 248, 252);
+  --foreground: rgb(9, 11, 18);
+  --surface: rgb(236, 238, 244);
+  --surface-elevated: rgb(255, 255, 255);
+  --card: rgb(255, 255, 255);
+  --card-foreground: rgb(9, 11, 18);
+  --popover: rgb(255, 255, 255);
+  --popover-foreground: rgb(9, 11, 18);
+  --primary: rgb(222, 28, 70);
+  --primary-muted: rgba(222, 28, 70, 0.15);
+  --primary-foreground: rgb(250, 248, 245);
+  --secondary: rgb(224, 228, 239);
+  --secondary-foreground: rgb(18, 22, 31);
+  --muted: rgb(232, 235, 242);
+  --muted-foreground: rgb(81, 85, 97);
+  --accent: var(--muted);
+  --accent-foreground: var(--foreground);
+  --brand-accent: rgb(0, 163, 176);
+  --brand-accent-foreground: rgb(250, 248, 245);
+  --destructive: rgb(219, 0, 23);
+  --destructive-foreground: rgb(250, 248, 245);
+  --border: rgba(211, 215, 226, 0.6);
+  --input: rgb(219, 222, 229);
+  --ring: rgb(222, 28, 70);
+  --jp: rgb(19, 22, 29);
+  --jp-muted: rgb(67, 71, 83);
+  --pos-noun: rgb(156, 95, 0);
+  --pos-verb: rgb(0, 121, 158);
+  --pos-adj: rgb(0, 124, 70);
+  --pos-particle: rgb(120, 112, 133);
+  --pos-adv: rgb(169, 63, 151);
+  --chart-1: var(--primary);
+  --chart-2: var(--brand-accent);
+  --chart-3: var(--pos-adj);
+  --chart-4: var(--pos-noun);
+  --chart-5: var(--pos-adv);
+  --sidebar: var(--surface-elevated);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--muted);
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+  --radius: 0.625rem;
+}
+
+.dark {
+  --background: rgb(11, 13, 20);
+  --foreground: rgb(246, 245, 241);
+  --surface: rgb(19, 22, 30);
+  --surface-elevated: rgb(26, 30, 41);
+  --card: rgb(19, 22, 30);
+  --card-foreground: rgb(246, 245, 241);
+  --popover: rgb(23, 27, 40);
+  --popover-foreground: rgb(246, 245, 241);
+  --primary: rgb(255, 116, 127);
+  --primary-muted: rgba(255, 116, 127, 0.15);
+  --primary-foreground: rgb(11, 13, 20);
+  --secondary: rgb(38, 45, 66);
+  --secondary-foreground: rgb(246, 245, 241);
+  --muted: rgb(31, 36, 48);
+  --muted-foreground: rgb(146, 152, 168);
+  --accent: var(--muted);
+  --accent-foreground: var(--foreground);
+  --brand-accent: rgb(0, 212, 223);
+  --brand-accent-foreground: rgb(11, 13, 20);
+  --destructive: rgb(249, 65, 68);
+  --destructive-foreground: rgb(250, 248, 245);
+  --border: rgba(41, 45, 59, 0.6);
+  --input: rgb(36, 40, 53);
+  --ring: rgb(255, 116, 127);
+  --jp: rgb(251, 248, 241);
+  --jp-muted: rgb(188, 183, 169);
+  --pos-noun: rgb(238, 183, 82);
+  --pos-verb: rgb(68, 206, 221);
+  --pos-adj: rgb(83, 210, 136);
+  --pos-particle: rgb(137, 128, 153);
+  --pos-adv: rgb(225, 139, 218);
+  --chart-1: var(--primary);
+  --chart-2: var(--brand-accent);
+  --chart-3: var(--pos-adj);
+  --chart-4: var(--pos-noun);
+  --chart-5: var(--pos-adv);
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--muted);
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    @apply font-sans;
+  }
+}
