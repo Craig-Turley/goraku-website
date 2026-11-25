@@ -1,4 +1,4 @@
-import { ArrowDown, Moon, Sun } from "lucide-react"
+import { Moon, Sun } from "lucide-react"
 import { Link, NavLink, useLocation } from "react-router"
 
 import { DiscordIcon } from "@/components/discord-icon"
