@@ -17,19 +17,19 @@ export const screenshots: Record<
     alt: "Goraku running on a phone",
   },
   popup: {
-    src: "popup.png",
+    src: "/popup.png",
     alt: "Goraku displaying popup definitions for a scanned word",
   },
   anki: {
-    src: "anki_export.png",
+    src: "/anki_export.png",
     alt: "Creating a custom flashcard in Goraku to send to Anki",
   },
   dictionaries: {
-    src: "custom_dictionaries.png",
+    src: "/custom_dictionaries.png",
     alt: "The custom dictionary library in Goraku",
   },
   dictionaryInstall: {
-    src: "dictionary_download.gif",
+    src: "/dictionary_download.gif",
     alt: "Walkthrough of downloading a dictionary ZIP and importing it in Goraku using the plus button on the Dictionaries screen",
   },
 }
